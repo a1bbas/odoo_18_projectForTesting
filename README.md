@@ -1,1 +1,0 @@
-# odoo_18_projectForTesting
